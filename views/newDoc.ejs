@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Create New Design Doc</h1>
+        <a class="backBTN" href="/main">← Back</a>
+    </header>
+    
+    <main>
+        <form class="doc-form" action="/create" method="POST">
+            <input type="text" name="title" placeholder="Document Title" required>
+            <textarea name="text" placeholder="Write your design document here..." rows="15" required></textarea>
+            <button class="btn-save" type="submit">Create Document</button>
+        </form>
+    </main>
+</body>
+</html>

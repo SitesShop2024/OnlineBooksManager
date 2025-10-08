@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/form.css">
+</head>
+<body>
+    <div class="form">
+        <form class="form_" action="/register" method="post">
+            <label>Register </label>
+            <a href="/login">Already have an account? You can login here</a>
+            <div class="form-input_">
+                <input type="text" name="username" placeholder="Write your fullname here" required>
+                <input type="text" name="password" placeholder="Write your password here" required>
+            </div>
+            <div>
+                <p>I have read and agree to the project rules</p>
+                <input class="check" type="checkbox" required>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>

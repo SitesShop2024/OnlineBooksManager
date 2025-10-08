@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Online Books</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+
+<body>
+    <header>
+        <h1>Free <span>Online Books</span></h1>
+        <div class="headerBTNS">
+            <a class="createBTN" href="/newBook">+ Create New</a>
+            <a class="booksListBTN" href="/mybooks">My Books</a>
+        </div>
+    </header>
+    
+    <main>
+        <% if (docs.length === 0) { %>
+            <div class="empty-state">
+                <p>No books yet. You can publish your own book <a href="/newDoc">there</a></p>
+            </div>
+        <% } %>
+        
+        <% docs.forEach(doc => { %>
+            <div class="card">
+                <div class="card-header">
+                    <h2><%= doc.title %></h2>
+                    <div class="card-actions">
+                        <a href="/open/<%= doc.id %>" class="btn-open">Open</a>
+                    </div>
+                </div>
+                <div class="content"><%= doc.text %></div>
+                <div class="meta">
+                    Created: <%= new Date(doc.created_at).toLocaleDateString() %>
+                    <% if (doc.created_at !== doc.updated_at) { %>
+                     | Updated: <%= new Date(doc.updated_at).toLocaleDateString() %>
+                    <% } %>
+                    Creator: <%= doc.creator %>
+                </div>
+            </div>
+        <% }) %>
+    </main>
+</body>
+</html>

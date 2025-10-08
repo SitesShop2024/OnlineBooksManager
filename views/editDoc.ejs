@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Edit Document</h1>
+        <a class="backBTN" href="/main">← Back</a>
+    </header>
+    
+    <main>
+        <form class="doc-form" action="/update/<%= doc.id %>" method="POST">
+            <input type="text" name="title" placeholder="Document Title" value="<%= doc.title %>" required>
+            <textarea name="text" placeholder="Write your design document here..." rows="15" required><%= doc.text %></textarea>
+            <div class="form-actions">
+                <button type="submit" class="btn-save">💾 Save Changes</button>
+                <a href="/" class="btn-cancel">Cancel</a>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
